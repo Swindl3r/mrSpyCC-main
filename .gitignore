@@ -38,3 +38,17 @@ references/
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+
+bin/
+obj/
+*.exe
+*.dll
+*.onnx
+*.bin
+.vs/
+*.user
+*.suo
+*.env
+*secret*
+*token*
