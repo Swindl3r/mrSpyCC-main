@@ -15,13 +15,14 @@ public sealed class SceneSignalDetector
     {
         if (width < 4 || height < 4 || (long)width * height * 4 > bgra.Length)
             throw new ArgumentException("Invalid frame");
+        byte[] frameForRows = bgra.ToArray();
         bool IsBlackRow(int y)
         {
             int dark = 0, count = 0;
             for (int x = 0; x < width; x += 3)
             {
                 int i = (y * width + x) * 4;
-                int r = bgra[i + 2], g = bgra[i + 1], b = bgra[i];
+                int r = frameForRows[i + 2], g = frameForRows[i + 1], b = frameForRows[i];
                 if (Math.Max(r, Math.Max(g, b)) < 22) dark++;
                 count++;
             }

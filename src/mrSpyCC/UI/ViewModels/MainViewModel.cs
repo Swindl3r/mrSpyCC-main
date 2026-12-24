@@ -625,6 +625,9 @@ public sealed class MainViewModel : INotifyPropertyChanged, IDisposable
     private void RegisterAllEffects()
     {
         AllEffects.Clear();
+        AddEffect(new AiLiteAmbilightEffect(), "YardÄ±mcÄ± & Oyun", "AI Lite sahne analizi", "ğŸ¤–");
+        AddEffect(new AiAdvancedAmbilightEffect(), "YardÄ±mcÄ± & Oyun", "AI Advanced sahne analizi", "ğŸ¤–");
+        AddEffect(new AiHybridAmbilightEffect(), "YardÄ±mcÄ± & Oyun", "AI Hybrid Ambilight", "ğŸ¤–");
 
         // 1. Canlı Varlıklar (Living Beings & AI Companions)
         AddEffect(LivingEyes, "🐾 Canlı Varlıklar", "Fareyi takip eden gözler; göz kırpar, yazarken odaklanır, uyur.", "👁️");
